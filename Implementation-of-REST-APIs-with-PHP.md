@@ -197,4 +197,4 @@ Tips for setting up the fields:
 * is_public set as enum with values 'Y' and 'N' and set default "as defined" -> 'N'
 
 ## PHP MySQL queries
-Here's a list of often used queries: [PHP MySQL queries](php_mysql.html).
+Here's a list of often used queries: [PHP MySQL Code Snippets](PHP-MySQL-Code-Snippets).

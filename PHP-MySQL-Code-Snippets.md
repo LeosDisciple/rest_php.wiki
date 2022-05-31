@@ -1,3 +1,5 @@
+This page shows how to write some often used MySQL requests in PHP.
+
 # Retrieve data from form
 ```
 // Retrieve data from form

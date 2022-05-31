@@ -112,4 +112,4 @@ And then the server:
 
 ## The implementation
 How to implement a REST API in PHP is described in the following subpage:
-[Implementation of REST APIs with PHP](implementation.html)
+[Implementation of REST APIs with PHP](Implementation-of-REST-APIs-with-PHP)

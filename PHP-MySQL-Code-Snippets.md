@@ -1,7 +1,4 @@
-# PHP MySQL Requests
-This page shows how to write some often used MySQL requests in PHP.
-
-## Retrieve data from form
+# Retrieve data from form
 ```
 // Retrieve data from form
 print "<br>REQUEST:<br>";
@@ -10,7 +7,7 @@ $entry = $_REQUEST['entry'];
 print "<br><br>The data to be entered in to DB: ".$entry."<br><br>";
 ```
 
-## Open DB connection
+# Open DB connection
 ```
 // Open connection
 $connection = mysqli_connect("localhost","root","","udemy_php_tutorial");
@@ -21,7 +18,7 @@ if (!$connection) {
 }
 ```
 
-## Write
+# Write
 ```
 // Write into table
 print $sql."<br><br>";
@@ -30,7 +27,7 @@ mysqli_query($connection, $sql);
 print "<br>SQL query finished!";`
 ```
 
-## Read
+# Read
 ```
 // Read from table
 $sql = "SELECT * FROM tutorial_table";
@@ -45,7 +42,7 @@ while ($row = mysqli_fetch_array($result)) {
 print "<br>Finished, value of row: ---".$row."---";
 ```
 
-## Where statement
+# Where statement
 ```
 // WHERE
 $sql = "SELECT * FROM tutorial_table WHERE family_name = 'Rose'";
@@ -66,7 +63,7 @@ while ($row = mysqli_fetch_array($result)) {
 }
 ```
 
-## Update
+# Update
 ```
 // UPDATE
 $sql = "UPDATE tutorial_table SET mark='".rand(7,10)."' WHERE id='1'";
@@ -86,7 +83,7 @@ while ($row = mysqli_fetch_array($result)) {
 print "<br>Finished, value of row: ---".$row."---";
 ```
 
-## Delete
+# Delete
 ```
 // DELETE
 $sql = "DELETE FROM tutorial_table WHERE id>'20'";
@@ -106,7 +103,7 @@ while ($row = mysqli_fetch_array($result)) {
 print "<br>Finished, value of row: ---".$row."---";
 ```
 
-## Close DB connection
+# Close DB connection
 ```
 mysqli_close($connection);
 ```

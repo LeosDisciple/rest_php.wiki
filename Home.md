@@ -57,7 +57,7 @@ Here are the most common ones and their applications:
 After every call on a REST endpoint, the client will receive a **status code** and a **payload (JSON)**.
 
 ##### Status Code
-Every call on a REST endpoint will return a HTTP response status code informing the client on the outcome of the operation.\
+Every call on a REST endpoint will return an HTTP response status code informing the client of the outcome of the operation.\
 See [List of HTTP status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes).
 
 ##### Payload (JSON)

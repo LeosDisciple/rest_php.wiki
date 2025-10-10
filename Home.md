@@ -69,7 +69,7 @@ It has the following structure:
   * Message -> contains a list of humanly readable messages from the server
 * Data
   * RowsReturned -> Number of objects returned
-  * "Tasks" -> List of every object returned
+  * "notes" -> List of every object returned
 
 Here's an example of a successful GET request:
 ```

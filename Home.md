@@ -17,7 +17,7 @@ REST APIs are a popular way of implementing backend interfaces (see [Representat
 * Methods
   * POST
     * Creates a note (CREATE operator)
-    * POST www.example.com/notes + JSON object creates a new task and returns its id
+    * POST www.example.com/notes + JSON object creates a new note and returns its id
   * GET
     * Returns notes (READ operator)
     * GET www.example.com/notes returns all notes
